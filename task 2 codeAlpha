@@ -1,0 +1,60 @@
+ //task 2 matrix operations
+#include <stdio.h>
+
+int main() {
+    int r,c;
+    int i,j;
+    printf("Enter the number of rows and columns:");
+    scanf("%d %d",&r,&c);
+    int A[r][c],B[r][c],result[r][c];
+    printf("Enter the elements of matrix A:\n");
+    for(i=0;i<r;i++){
+        for(j=0;j<c;j++){
+            scanf("%d",&A[i][j]);
+        }
+    }
+    printf("Enter the elements of matrix B:\n");
+    for(i=0;i<r;i++){
+        for(j=0;j<c;j++){
+            scanf("%d",&B[i][j]);
+        }
+    }
+//MATRIX ADDITION
+for(i=0;i<r;i++){
+    for(j=0;j<c;j++){
+        result[i][j]=A[i][j]+B[i][j];
+    }
+}printf("Matrix after addition:\n");
+for(i=0;i<r;i++){
+    for(j=0;j<c;j++){
+        printf("%d ",result[i][j]);
+    }printf("\n");
+}
+//Matrix scaling the result matix after addition
+int scalefactor;
+printf("Enter the scaling factor:");
+scanf("%d",&scalefactor);
+printf("Matrix after scaling the result matrix after addition (multing the matrix with a number):\n");
+for(i=0;i<r;i++){
+    for(j=0;j<c;j++){
+        printf("%d ",result[i][j]*scalefactor);}
+        printf("\n");
+    }
+    
+//Matrix transpose of result matrix after addition
+int transpose[c][r];
+printf("\n Original matrix after addition:\n");
+for(i=0;i<r;i++){
+    for(j=0;j<c;j++){
+        printf("%d ",result[i][j]);
+    }printf("\n");}
+    printf("Transposed Matrix:\n");
+    for(i=0;i<c;i++){
+        for(j=0;j<r;j++){
+            printf("%d ",transpose[i][j]);}
+            printf("\n");
+        
+    }
+
+    return 0;
+}
